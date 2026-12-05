@@ -13,7 +13,7 @@ echo "*** END /etc/hosts ***"
 if [ -f /data/persistent/public/mtlsclient.pem ]; then
   echo "Certificates exist, skipping init."
 else
-  /kw_product_init init /pvarki/kraftwerk-init.json
+  /kw_product_init init --keytype RSA /pvarki/kraftwerk-init.json
   sleep 2
 fi
 
