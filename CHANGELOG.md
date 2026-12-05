@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.5.1](https://github.com/pvarki/python-matrix-rmapi/compare/v1.5.0...v1.5.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* bootstrap Matrix RMAPI with an RSA identity ([7e058ec](https://github.com/pvarki/python-matrix-rmapi/commit/7e058ec8069cdff6249670c85d2f1c39e74e6159))
+
+
+### Other Changes
+
+* **deps:** update Kraftwerk helper to 1.5.0 ([1b71e7d](https://github.com/pvarki/python-matrix-rmapi/commit/1b71e7de815d087f48550e9a02d2992343d01ec6))
+
 ## [1.5.0](https://github.com/pvarki/python-matrix-rmapi/compare/v1.4.0...v1.5.0) (2026-10-31)
 
 
