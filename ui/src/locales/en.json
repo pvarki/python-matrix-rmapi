@@ -133,12 +133,8 @@
         "description": "Open Element X and select \"Sign in manually\"."
       },
       "mobile-step-2": {
-        "title": "Choose account provider | Element X",
-        "description": "Select \"Other\"."
-      },
-      "mobile-step-3": {
-        "title": "Server address | Element X",
-        "description": "Paste the server address you copied earlier (1). Select the server below (2)."
+        "title": "Account provider | Element X",
+        "description": "Select \"Clear\". Paste the server address you copied earlier. Select \"Continue\"."
       },
       "mobile-step-4": {
         "title": "Log in | Element X",
@@ -146,7 +142,7 @@
       },
       "mobile-step-5": {
         "title": "Log in | Element X",
-        "description": "Provide your certificate if asked for (1) and continue (2)."
+        "description": "Provide your certificate if asked for (1) and continue (2). The browser can offer only a certificate that is in the Android credential store. If the browser shows a username and password form, close the browser fully and try again."
       },
       "mobile-step-6": {
         "title": "Create account | Element X",

@@ -133,12 +133,8 @@
         "description": "Avaa Element X ja valitse \"Kirjaudu sisään manuaalisesti\"."
       },
       "mobile-step-2": {
-        "title": "Valitse tilin tarjoaja | Element X",
-        "description": "Valitse \"Muu\"."
-      },
-      "mobile-step-3": {
-        "title": "Palvelimen osoite | Element X",
-        "description": "Liitä aiemmin kopioimasi palvelimen osoite (1). Valitse alla oleva palvelin (2)."
+        "title": "Tilin tarjoaja | Element X",
+        "description": "Valitse \"Tyhjennä\". Liitä aiemmin kopioimasi palvelimen osoite. Valitse \"Jatka\"."
       },
       "mobile-step-4": {
         "title": "Kirjaudu sisään | Element X",
@@ -146,7 +142,7 @@
       },
       "mobile-step-5": {
         "title": "Kirjaudu sisään | Element X",
-        "description": "Anna varmenteesi pyydettäessä (1) ja jatka (2)."
+        "description": "Anna varmenteesi pyydettäessä (1) ja jatka (2). Selain voi tarjota vain Androidin tunnistetietojen tallennustilassa olevaa varmennetta. Jos selain näyttää käyttäjätunnus- ja salasanalomakkeen, sulje selain kokonaan ja yritä uudelleen."
       },
       "mobile-step-6": {
         "title": "Luo tili | Element X",
