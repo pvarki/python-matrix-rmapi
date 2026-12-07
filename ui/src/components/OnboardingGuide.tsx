@@ -133,13 +133,6 @@ const ONBOARDING_GROUPS: OnboardingGroup[] = [
         mobileImage: "/ui/matrix/assets/elementx/elementx2.webp",
       },
       {
-        id: "mobile-step-3",
-        title: "onboarding.steps.mobile-step-3.title",
-        description: "onboarding.steps.mobile-step-3.description",
-        image: "/ui/matrix/assets/elementx/elementx3.webp",
-        mobileImage: "/ui/matrix/assets/elementx/elementx3.webp",
-      },
-      {
         id: "mobile-step-4",
         title: "onboarding.steps.mobile-step-4.title",
         description: "onboarding.steps.mobile-step-4.description",
