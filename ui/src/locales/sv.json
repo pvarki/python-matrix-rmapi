@@ -133,12 +133,8 @@
         "description": "Öppna Element X och välj \"Logga in manuellt\"."
       },
       "mobile-step-2": {
-        "title": "Välj kontoleverantör | Element X",
-        "description": "Välj \"Annan\"."
-      },
-      "mobile-step-3": {
-        "title": "Serveradress | Element X",
-        "description": "Klistra in serveradressen du kopierade tidigare (1). Välj servern nedan (2)."
+        "title": "Kontoleverantör | Element X",
+        "description": "Välj \"Rensa\". Klistra in serveradressen du kopierade tidigare. Välj \"Fortsätt\"."
       },
       "mobile-step-4": {
         "title": "Logga in | Element X",
@@ -146,7 +142,7 @@
       },
       "mobile-step-5": {
         "title": "Logga in | Element X",
-        "description": "Ange ditt certifikat om du blir ombedd (1) och fortsätt om du blir ombedd (2)."
+        "description": "Ange ditt certifikat om du blir ombedd (1) och fortsätt (2). Webbläsaren kan bara erbjuda ett certifikat som finns i Androids lagring för inloggningsuppgifter. Om webbläsaren visar ett formulär för användarnamn och lösenord, stäng webbläsaren helt och försök igen."
       },
       "mobile-step-6": {
         "title": "Skapa konto | Element X",
