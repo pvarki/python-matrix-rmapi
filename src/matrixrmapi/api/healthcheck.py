@@ -13,6 +13,9 @@ LOGGER = logging.getLogger(__name__)
 
 router = APIRouter()
 
+# One client for the life of the worker
+_CLIENT = httpx.AsyncClient()
+
 
 @router.get("")
 async def request_healthcheck(request: Request) -> ProductHealthCheckResponse:
@@ -31,14 +34,13 @@ async def request_healthcheck(request: Request) -> ProductHealthCheckResponse:
         return ProductHealthCheckResponse(
             healthy=False, extra=f"only {ready}/{WEB_CONCURRENCY} workers initialised"
         )
-    async with httpx.AsyncClient() as client:
-        for name, url in (("Synapse", SYNAPSE_URL), ("MAS", MAS_HEALTH_URL)):
-            try:
-                resp = await client.get(f"{url}/health", timeout=2.0)
-                resp.raise_for_status()
-            except httpx.HTTPError as exc:
-                LOGGER.warning("%s health check failed: %s", name, exc)
-                return ProductHealthCheckResponse(
-                    healthy=False, extra=f"{name} health check failed"
-                )
+    for name, url in (("Synapse", SYNAPSE_URL), ("MAS", MAS_HEALTH_URL)):
+        try:
+            resp = await _CLIENT.get(f"{url}/health", timeout=2.0)
+            resp.raise_for_status()
+        except httpx.HTTPError as exc:
+            LOGGER.warning("%s health check failed: %s", name, exc)
+            return ProductHealthCheckResponse(
+                healthy=False, extra=f"{name} health check failed"
+            )
     return ProductHealthCheckResponse(healthy=True)
