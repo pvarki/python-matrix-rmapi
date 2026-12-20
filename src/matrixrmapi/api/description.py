@@ -7,6 +7,8 @@ from fastapi import APIRouter, HTTPException
 from libpvarki.schemas.product import ProductDescription
 from pydantic import BaseModel, Extra, Field
 
+from .. import config
+
 LOGGER = logging.getLogger(__name__)
 
 router = APIRouter()  # These endpoints are public
@@ -77,7 +79,7 @@ async def return_product_description_extended(
     language: str,
 ) -> ProductDescriptionExtended:
     """Fetch description from each product in manifest"""
-    docs_url = f"https://docs.pvarki.fi/{language}/docs/guides/matrix-guide"
+    docs_url = f"{config.DOCS_BASE_URL}/{language}/guides/matrix-guide"
 
     if language == "fi":
         return ProductDescriptionExtended(

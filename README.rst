@@ -119,6 +119,9 @@ Configuration
    * - Environment variable
      - Default
      - Description
+   * - ``DOCS_BASE_URL``
+     - ``https://docs.opendefence.fi``
+     - Start of the guide link in the product description. A deployment that cannot reach the public site names its own copy
    * - ``SYNAPSE_URL``
      - ``http://synapse:8008``
      - Internal URL of the Synapse homeserver
