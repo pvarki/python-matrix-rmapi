@@ -17,6 +17,11 @@ TEMPLATES_PATH: Path = cfg(
     "TEMPLATES_PATH", cast=Path, default=Path(__file__).parent / "templates"
 )
 
+# The guide link of the product description starts with this. A deployment that
+# cannot reach the public site points it at its own copy.
+DOCS_BASE_URL: str = cfg("DOCS_BASE_URL", default="https://docs.opendefence.fi").rstrip(
+    "/"
+)
 SYNAPSE_URL: str = cfg("SYNAPSE_URL", default="http://synapse:8008")
 
 # MAS internal listener: health, oauth, admin API
