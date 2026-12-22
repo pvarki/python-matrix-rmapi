@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/pvarki/python-matrix-rmapi/compare/v1.5.2...v1.6.0) (2026-12-22)
+
+
+### Features
+
+* make the docs address configurable and fix the guide link ([7b716f2](https://github.com/pvarki/python-matrix-rmapi/commit/7b716f2cfbc9fc5d23a4f8a8393518418c392f32))
+
 ## [1.5.2](https://github.com/pvarki/python-matrix-rmapi/compare/v1.5.1...v1.5.2) (2026-12-19)
 
 
