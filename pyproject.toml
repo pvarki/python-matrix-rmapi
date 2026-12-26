@@ -1,6 +1,6 @@
 [project]
 name = "matrixrmapi"
-version = "1.6.1"
+version = "1.6.2"
 description = "Matrix service RASENMAEHER integration API service"
 authors = [{ name = "logaritmi", email = "logaritmi@FIXME.com" }]
 license = { text = "MIT" }
@@ -15,7 +15,7 @@ dependencies = [
     "uvicorn[standard]>=0.20,<1.0",
     "gunicorn>=21.0,<25.0",
     "httpx>=0.28.1,<1.0",
-    "filelock>=4.2.4,<5.0",
+    "filelock>=4.3.0,<5.0",
     "python-ulid>=3.0,<4.0",
 ]
 
@@ -28,13 +28,13 @@ matrixrmapi = "matrixrmapi.console:matrixrmapi_cli"
 
 [dependency-groups]
 dev = [
-    "pytest>=8.0,<9.0",
+    "pytest>=9.0.3,<10.0",
     "coverage>=7.4,<8.0",
     "pytest-cov>=4.1,<5.0",
     "bandit>=1.8,<2.0",
     "mypy>=1.15,<2.0",
     "prek>=0.3,<1.0",
-    "pytest-asyncio>=0.21,<1.0",
+    "pytest-asyncio>=1.4,<2.0",
     "detect-secrets>=1.5,<2.0",
 ]
 
