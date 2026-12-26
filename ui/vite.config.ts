@@ -4,9 +4,7 @@ import { federation } from "@module-federation/vite";
 import path from "path";
 import tailwindcss from "@tailwindcss/vite";
 
-export default defineConfig(({ mode }) => {
-  const isProd = mode === "production";
-
+export default defineConfig(() => {
   return {
     server: {
       fs: {
@@ -35,24 +33,12 @@ export default defineConfig(({ mode }) => {
         },
         remotes: {},
         shared: {
-          react: {
-            requiredVersion: "18.3.1",
-            singleton: true,
-          },
-          i18next: {
-            requiredVersion: "25.6.2",
-            singleton: true,
-          },
-          "react-i18next": {
-            requiredVersion: "16.3.3",
-            singleton: true,
-          },
-          "@tanstack/react-router": {
-            requiredVersion: "1.135.2",
-            singleton: true,
-          },
+          react: { singleton: true },
+          i18next: { singleton: true },
+          "react-i18next": { singleton: true },
+          "@tanstack/react-router": { singleton: true },
         },
-        runtime: "@module-federation/enhanced/runtime",
+        dts: false,
       }),
       react(),
       tailwindcss(),
