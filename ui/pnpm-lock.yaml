@@ -8,9 +8,6 @@ overrides:
   minimatch@10: ^11.0.8
   "@tailwindcss/typography>postcss-selector-parser": ^6.1.6
 
-patchedDependencies:
-  picomatch@4.0.7: f10928d999fcb91a16f3151aaee3e1afad14278371c3db2e6a071a666368aa49
-
 importers:
   .:
     dependencies:
@@ -6146,9 +6143,9 @@ snapshots:
 
   fast-uri@3.1.9: {}
 
-  fdir@6.5.0(picomatch@4.0.7(patch_hash=f10928d999fcb91a16f3151aaee3e1afad14278371c3db2e6a071a666368aa49)):
+  fdir@6.5.0(picomatch@4.0.7):
     optionalDependencies:
-      picomatch: 4.0.7(patch_hash=f10928d999fcb91a16f3151aaee3e1afad14278371c3db2e6a071a666368aa49)
+      picomatch: 4.0.7
 
   file-entry-cache@11.1.5:
     dependencies:
@@ -6372,8 +6369,7 @@ snapshots:
 
   picocolors@1.1.1: {}
 
-  picomatch@4.0.7(patch_hash=f10928d999fcb91a16f3151aaee3e1afad14278371c3db2e6a071a666368aa49):
-    {}
+  picomatch@4.0.7: {}
 
   postcss-selector-parser@6.1.6:
     dependencies:
@@ -6629,8 +6625,8 @@ snapshots:
 
   tinyglobby@0.2.17:
     dependencies:
-      fdir: 6.5.0(picomatch@4.0.7(patch_hash=f10928d999fcb91a16f3151aaee3e1afad14278371c3db2e6a071a666368aa49))
-      picomatch: 4.0.7(patch_hash=f10928d999fcb91a16f3151aaee3e1afad14278371c3db2e6a071a666368aa49)
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
 
   ts-api-utils@2.5.0(typescript@5.4.5):
     dependencies:
@@ -6694,8 +6690,8 @@ snapshots:
   vite@6.4.6(jiti@2.7.0)(lightningcss@1.32.0):
     dependencies:
       esbuild: 0.25.12
-      fdir: 6.5.0(picomatch@4.0.7(patch_hash=f10928d999fcb91a16f3151aaee3e1afad14278371c3db2e6a071a666368aa49))
-      picomatch: 4.0.7(patch_hash=f10928d999fcb91a16f3151aaee3e1afad14278371c3db2e6a071a666368aa49)
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
       postcss: 8.5.31
       rollup: 4.65.1
       tinyglobby: 0.2.17
