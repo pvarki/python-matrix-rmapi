@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.6.2](https://github.com/pvarki/python-matrix-rmapi/compare/v1.6.0...v1.6.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update UI dependencies and align module federation ([35784ab](https://github.com/pvarki/python-matrix-rmapi/commit/35784abfc66889d54a7e8395c2f81e2428e88f49))
+* **deps:** update vulnerable Python dependencies ([3f122bf](https://github.com/pvarki/python-matrix-rmapi/commit/3f122bf7005ecf5ad1ebb75096a23194dfba1f8c))
+* **release:** restore the last published Matrix version ([212bfcd](https://github.com/pvarki/python-matrix-rmapi/commit/212bfcd36c465b8344e81ab42691ac8ca14f7d78))
+
+
+### Other Changes
+
+* Add basic agent instructions ([95d2e29](https://github.com/pvarki/python-matrix-rmapi/commit/95d2e29f221a09f0d338e10e773834a637b82a82))
+* Clarify release-please instructions ([f3163d3](https://github.com/pvarki/python-matrix-rmapi/commit/f3163d338b8568f7e686ff6b16fe607b27b4b344))
+* **ui:** remove the local picomatch backport ([56bd8f6](https://github.com/pvarki/python-matrix-rmapi/commit/56bd8f6b9360c8095b6e47caf81bd8583bdc298a))
+
 ## [1.6.0](https://github.com/pvarki/python-matrix-rmapi/compare/v1.5.2...v1.6.0) (2026-12-22)
 
 
